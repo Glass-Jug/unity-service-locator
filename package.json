@@ -1,0 +1,10 @@
+{
+  "name": "io.github.glass-jug.unity-service-locator",
+  "version": "1.0.0",
+  "displayName": "Unity Service Locator",
+  "description": "A Service Locator implementation for Glass Jug's uses in Unity.",
+  "author": {
+    "name": "Glass Jug Games",
+    "url": "https://github.com/Glass-Jug/unity-service-locator"
+  }
+}
