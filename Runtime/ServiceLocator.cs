@@ -57,5 +57,10 @@ namespace GlassJug.ServiceLocator
             if (Services.ContainsKey(typeof(T)))
                 Services.Remove(typeof(T));
         }
+
+        public static void UnregisterAllServices()
+        {
+            Services.Clear();
+        }
     }
 }
