@@ -1,6 +1,5 @@
 {
-    "name": "ServiceLocator",
-    "rootNamespace": "GlassJug.ServiceLocator",
+    "name": "GlassJug.ServiceLocator",
     "references": [],
     "includePlatforms": [],
     "excludePlatforms": [],
