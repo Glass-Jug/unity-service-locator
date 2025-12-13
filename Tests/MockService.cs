@@ -1,4 +1,4 @@
-namespace package.Tests
+namespace GlassJug.ServiceLocator.Tests
 {
     public class MockService
     {
